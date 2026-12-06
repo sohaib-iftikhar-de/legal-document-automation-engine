@@ -1,0 +1,94 @@
+{
+  "matterId": "M-2026-00103",
+  "caseType": "dissolution",
+  "county": "Pierce",
+  "representation": {
+    "firmRepresents": "petitioner",
+    "attorney": {
+      "name": "Alex Example",
+      "wsbaNumber": "054321",
+      "firm": "Example Family Law PLLC",
+      "address": {
+        "line1": "100 Sample Avenue, Suite 400",
+        "city": "Seattle",
+        "state": "WA",
+        "zip": "98101"
+      },
+      "email": "alex@example-familylaw.test"
+    }
+  },
+  "parties": {
+    "client": {
+      "firstName": "Jordan",
+      "middleName": "Lee",
+      "lastName": "Testperson",
+      "residenceCounty": "King",
+      "residenceState": "Washington"
+    },
+    "otherParty": {
+      "firstName": "Casey",
+      "lastName": "Testperson",
+      "residenceCounty": "Snohomish",
+      "residenceState": "Washington"
+    }
+  },
+  "marriage": {
+    "date": "2015-06-20",
+    "city": "Seattle",
+    "state": "Washington",
+    "household": {
+      "status": "separate",
+      "since": "2026-01-15"
+    }
+  },
+  "personalJurisdiction": {
+    "respondentLivesInWashington": true,
+    "livedInWashingtonWhileMarriedAndPetitionerStillDoes": true,
+    "mayHaveConceivedChildInWashington": false
+  },
+  "marriageEnded": {
+    "on": "filing"
+  },
+  "requests": {
+    "nameChange": false,
+    "feesAndCosts": false,
+    "protectionOrder": true,
+    "restrainingOrder": true,
+    "acceptServiceByEmail": false
+  },
+  "pregnancy": {
+    "pregnant": false
+  },
+  "children": [
+    {
+      "name": "Avery Testperson",
+      "age": 12
+    },
+    {
+      "name": "Quinn Testperson",
+      "age": 8
+    },
+    {
+      "name": "Rowan Testperson",
+      "age": 3
+    }
+  ],
+  "caseNumber": "26-3-01234-1",
+  "existingProtectionOrder": {
+    "court": "Pierce County Superior Court",
+    "caseNumber": "26-2-00456-7",
+    "expires": "2027-01-15"
+  },
+  "parentingPlan": {
+    "type": "temporary",
+    "findings": {
+      "abandonmentAbuseOrDomesticViolence": true,
+      "otherProblems": true,
+      "sexOffenseOrAbuse": false
+    },
+    "supervisedVisitation": true,
+    "parentingTime": {
+      "schedule": "residential"
+    }
+  }
+}

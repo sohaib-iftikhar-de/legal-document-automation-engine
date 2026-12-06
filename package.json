@@ -1,0 +1,37 @@
+{
+  "name": "legal-document-automation-engine",
+  "version": "1.0.0",
+  "description": "Fills official Washington family law court forms from a structured matter record: guarded form tagging, attachment assembly by rule, three-layer validation and audit receipts",
+  "main": "src/server.ts",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "build:forms": "tsx src/cli/build-forms.ts",
+    "generate": "tsx scripts/generate-samples.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1175.0",
+    "@xmldom/xmldom": "^0.9.12",
+    "docxtemplater": "^3.71.1",
+    "express": "^5.3.0",
+    "pg": "^8.23.1",
+    "pizzip": "^3.3.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.6",
+    "@types/pg": "^8.23.1",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.15",
+    "typescript": "5.8",
+    "vitest": "^5.1.1"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}

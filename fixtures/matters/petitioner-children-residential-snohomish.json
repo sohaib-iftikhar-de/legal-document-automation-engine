@@ -1,0 +1,85 @@
+{
+  "matterId": "M-2026-00102",
+  "caseType": "dissolution",
+  "county": "Snohomish",
+  "representation": {
+    "firmRepresents": "petitioner",
+    "attorney": {
+      "name": "Alex Example",
+      "wsbaNumber": "054321",
+      "firm": "Example Family Law PLLC",
+      "address": {
+        "line1": "100 Sample Avenue, Suite 400",
+        "city": "Seattle",
+        "state": "WA",
+        "zip": "98101"
+      },
+      "email": "alex@example-familylaw.test"
+    }
+  },
+  "parties": {
+    "client": {
+      "firstName": "Jordan",
+      "middleName": "Lee",
+      "lastName": "Testperson",
+      "residenceCounty": "King",
+      "residenceState": "Washington"
+    },
+    "otherParty": {
+      "firstName": "Casey",
+      "lastName": "Testperson",
+      "residenceCounty": "Snohomish",
+      "residenceState": "Washington"
+    }
+  },
+  "marriage": {
+    "date": "2015-06-20",
+    "city": "Seattle",
+    "state": "Washington",
+    "household": {
+      "status": "separate",
+      "since": "2025-11-01"
+    }
+  },
+  "personalJurisdiction": {
+    "respondentLivesInWashington": true,
+    "livedInWashingtonWhileMarriedAndPetitionerStillDoes": true,
+    "mayHaveConceivedChildInWashington": false
+  },
+  "marriageEnded": {
+    "on": "date",
+    "date": "2025-11-01"
+  },
+  "requests": {
+    "nameChange": false,
+    "feesAndCosts": true,
+    "protectionOrder": false,
+    "restrainingOrder": false,
+    "acceptServiceByEmail": true
+  },
+  "pregnancy": {
+    "pregnant": false
+  },
+  "children": [
+    {
+      "name": "Riley Testperson",
+      "age": 9
+    },
+    {
+      "name": "Morgan Testperson",
+      "age": 6
+    }
+  ],
+  "parentingPlan": {
+    "type": "proposal",
+    "findings": {
+      "abandonmentAbuseOrDomesticViolence": false,
+      "otherProblems": false,
+      "sexOffenseOrAbuse": false
+    },
+    "supervisedVisitation": false,
+    "parentingTime": {
+      "schedule": "residential"
+    }
+  }
+}
